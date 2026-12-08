@@ -1,5 +1,5 @@
 # Malon Frequency Analyzer
-
+ 
 A free, open-source, real-time **filter-bank spectrum analyzer** plugin (VST3 on Windows, VST3 + AU on macOS,
 VST3 on Linux for testing). Not FFT: a bank of parallel band-pass filters in 1/3, 1/4 or 1/6 octave, so you get
 instant attack and tidy low-frequency resolution, like a classic hardware RTA.
